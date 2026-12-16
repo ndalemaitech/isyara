@@ -3,7 +3,7 @@
 // Perangkai: huruf stabil ditambahkan ke subtitle sekali; pose SPASI/HAPUS menjalankan perintah;
 // HAPUS yang ditahan menghapus berulang seperti tombol backspace.
 
-import { perubahanBentuk } from "./fitur.js?v=78368ff9f0";
+import { perubahanBentuk } from "./fitur.js?v=3b331e8442";
 
 /** Apakah tangan sudah DIAM? Sama dengan penyaring.PemantauGerak di Python (T37). */
 export class PemantauGerak {
