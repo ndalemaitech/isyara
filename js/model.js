@@ -2,7 +2,7 @@
 // Sama dengan pipeline scikit-learn di src/isyara/model.py; datanya dari web/model/<sistem>.json
 // (dibuat scripts/ekspor_web.py). Keyakinan = porsi tetangga yang setuju (mis. 8 dari 9 = 89%).
 
-import { untukSistem } from "./fitur.js?v=3b331e8442";
+import { untukSistem } from "./fitur.js?v=28457b7b73";
 
 function dariBase64(teks) {
   const biner = atob(teks);
