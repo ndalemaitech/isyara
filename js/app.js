@@ -6,10 +6,10 @@
 // dicek SHA-256 08-12-2026). Website hanya bergantung pada host-nya sendiri, dan tetap jalan tanpa internet
 // kalau dibuka dari laptop (http://localhost). Demo di depan juri tidak boleh bergantung pada CDN luar.
 import { FilesetResolver, HandLandmarker, DrawingUtils } from "../vendor/mediapipe/vision_bundle.mjs";
-import { bentukTangan, sisiPython } from "./fitur.js?v=0fdd263841";
-import { Model } from "./model.js?v=0fdd263841";
-import { PemantauGerak, Penyaring, Perangkai } from "./penyaring.js?v=0fdd263841";
-import * as suara from "./suara.js?v=0fdd263841";
+import { bentukTangan, sisiPython } from "./fitur.js?v=1dbe761304";
+import { Model } from "./model.js?v=1dbe761304";
+import { PemantauGerak, Penyaring, Perangkai } from "./penyaring.js?v=1dbe761304";
+import * as suara from "./suara.js?v=1dbe761304";
 
 // Kode versi paket (?v=... ditempel scripts/bikin_web.py ke alamat app.js). Dipakai juga untuk file data,
 // supaya browser tidak mencampur file versi lama dari cache dengan versi baru (T44). Kosong saat pengembangan.
