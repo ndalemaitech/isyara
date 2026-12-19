@@ -3,7 +3,7 @@
 // Perangkai: huruf stabil ditambahkan ke subtitle sekali; pose SPASI/HAPUS menjalankan perintah;
 // HAPUS yang ditahan menghapus berulang seperti tombol backspace.
 
-import { perubahanBentuk } from "./fitur.js?v=a1bc685958";
+import { perubahanBentuk } from "./fitur.js?v=0fdd263841";
 
 /** Apakah tangan sudah DIAM? Sama dengan penyaring.PemantauGerak di Python (T37). */
 export class PemantauGerak {
@@ -95,9 +95,9 @@ export class Perangkai {
 
   spasi() {
     if (!this.teks || this.teks.endsWith(" ")) return null;
-    const kata = this.teks.split(" ").pop();
     this._tambah(" ");
-    return { jenis: "spasi", teks: kata };
+    // SELURUH subtitle sejauh ini, dibaca ulang utuh: "HALO" lalu "HALO NAMAKU" (sama dengan penyaring.py).
+    return { jenis: "spasi", teks: this.teks.split(" ").filter(Boolean).join(" ") };
   }
 
   hapus() {
